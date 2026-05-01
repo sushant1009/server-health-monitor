@@ -1,0 +1,27 @@
+{
+  "serverId": "server-demo",
+  "timestamp": "2026-04-27T12:00:00Z",
+  "cpuUsagePercent": 82.6,
+  "memoryUsagePercent": 78.3,
+  "diskUsagePercent": 61.1,
+  "topProcesses": [
+    {
+      "pid": 4001,
+      "name": "java",
+      "cpuPercent": 24.5,
+      "memoryBytes": 490000000
+    },
+    {
+      "pid": 2188,
+      "name": "python",
+      "cpuPercent": 14.7,
+      "memoryBytes": 220000000
+    },
+    {
+      "pid": 1775,
+      "name": "node",
+      "cpuPercent": 8.9,
+      "memoryBytes": 170000000
+    }
+  ]
+}

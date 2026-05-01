@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/health_monitor
+  jackson:
+    default-property-inclusion: non_null
+
+monitor:
+  scheduler-rate-ms: 5000
+  retention-hours: 24
+  thresholds:
+    cpu-usage-percent: 80.0
+    memory-usage-percent: 75.0
+
+logging:
+  level:
+    root: INFO
+    com.monitoring.health: DEBUG
